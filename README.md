@@ -39,3 +39,33 @@ int main()
     return 0;
 }
 ```
+### Problema 2
+- Cree una variable ‘b=87’, asigne un alias para modificar su valor y el de ‘a’ a b=12 y a=64. Muestre los valores de ‘a’ y ‘b’, antes y después de cambiar su valores, a su vez las direcciones de memoria.
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a = 10;
+    int b = 87;
+    int &ref1 = a;
+    int &ref2 = b;
+
+    cout << "Antes de modificar"<< endl;
+    cout << "Valor de 'a': " << a << endl;
+    cout << "Direccion de 'a': " << &a << endl;
+    cout << "Valor de 'b': " << b << endl;
+    cout << "Direccion de 'b': " << &b << endl;
+    
+    ref1 = 64; 
+    ref2 = 12;
+    cout << "Despues de modificar"<<endl;
+    cout << "Valor de 'a': " << a << endl;
+    cout << "Direccion de 'a': " << &a << endl;
+    cout << "Valor de 'b': " << b << endl;
+    cout << "Direccion de 'b': " << &b << endl;
+
+    return 0;
+}
+```
