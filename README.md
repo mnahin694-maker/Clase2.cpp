@@ -108,3 +108,29 @@ int main()
     return 0;
 }
 ```
+### Problema 4 
+Genere una función multiplicar con 4 parámetros Calcular el producto de los 4 valores y validar que sean todos positivos sino mostrar 
+msj : > [ERROR] Valor no valido
+``` cpp
+#include <iostream>
+using namespace std;
+
+
+int multiplicar(int, int, int, int);
+
+int multiplicar(int a, int b, int c, int d){
+    if(a<0 || b<0 || c<0 || d<0){
+        cout<< "> [ERROR] Valor no valido"<<endl;
+    }
+else {
+    return a*b*c*d;
+}
+}
+
+int main() {
+    cout << multiplicar(5, 6, 4, 6) <<endl;
+    
+    return 0;
+}
+
+```
