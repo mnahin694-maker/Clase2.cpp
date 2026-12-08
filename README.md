@@ -69,3 +69,42 @@ int main() {
     return 0;
 }
 ```
+### Problema 3 
+- Cree un namespace ‘Operacion’ que realice ambas operaciones sumar, identificado si es para suma de elementos en orden ‘Par’ o ‘Impar’.
+- Agregar la función resta en los namespace Impar y Par, siguiendo el mismo criterio que en suma (operar con posiciones impares o pares).
+```cpp
+#include <iostream>
+
+using namespace std;
+
+// Declaracion de namespaces
+namespace Operacion{
+    namespace Impar{
+    int suma(int a, int b, int c, int d){
+        return a+c;
+    }
+    int resta(int a, int b, int c, int d){
+        return a-c;
+    }
+    }
+    namespace Par{
+    int suma(int a, int b, int c, int d){
+        return b+d;
+    }
+
+    int resta(int a, int b, int c, int d){
+        return b-d;
+    }
+}
+}
+
+int main()
+{
+    cout << "Suma de impares: " << Operacion::Impar::suma(2,3,4,5) << endl;
+    cout << "Resta de impares: " << Operacion::Impar::resta(2,3,4,5) << endl;
+    cout << "Suma de pares: " << Operacion::Par::suma(2,3,4,5) << endl;
+    cout << "Resta de pares: " << Operacion::Par::resta(2,3,4,5) << endl;
+
+    return 0;
+}
+```
